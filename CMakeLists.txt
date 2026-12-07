@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(CaptureTheSarrum main.cpp
         cmdCursorTest.cpp
-        myChess.cpp)
+        myChess.cpp
+        WordSearch.cpp
+        chessV0.cpp)
